@@ -342,7 +342,6 @@ a {
   font-size: 1.06rem;
   line-height: 1.65;
   color: var(--text-2);
-  max-width: 56ch;
 }
 
 .hero-actions {
@@ -440,14 +439,14 @@ a {
 
 .split-section {
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 40px;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 32px;
   align-items: start;
 }
 
 .section-body {
-  max-width: 66ch;
   min-width: 0;
+  hyphens: none;
 }
 
 .section-body.full-col {
@@ -459,7 +458,6 @@ a {
   font-size: 1.08rem;
   line-height: 1.65;
   color: var(--text-1);
-  max-width: 62ch;
 }
 
 .section-body p {
@@ -601,7 +599,6 @@ a {
   margin: 0;
   padding-left: 20px;
   color: var(--text-2);
-  max-width: 64ch;
 }
 
 .timeline-detail li {
@@ -862,7 +859,38 @@ a {
   margin: 0;
   font-size: 0.94rem;
   color: var(--text-2);
-  max-width: 62ch;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-1);
+  text-decoration: none;
+  padding: 4px 0;
+  transition: color var(--dur-1) var(--ease);
+}
+
+.social-icon-link:hover,
+.footer-icon-link:hover {
+  color: var(--brand);
+}
+
+.footer-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  color: var(--text-2);
+  transition: color var(--dur-1) var(--ease), background-color var(--dur-1) var(--ease);
+}
+
+.footer-icon-link:hover {
+  background-color: var(--surface-1);
 }
 
 .credentials-actions {

@@ -889,6 +889,12 @@ a {
   margin: 0;
 }
 
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 .back-to-top {
   text-decoration: none;
   color: var(--text-2);

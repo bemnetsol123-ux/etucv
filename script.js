@@ -36,15 +36,15 @@
   }
 
   // Experience timeline filter
-  const filterPills = document.querySelectorAll('.filter-pill');
+  const filterTabs = document.querySelectorAll('.filter-tab');
   const timelineEntries = document.querySelectorAll('.timeline-entry');
 
-  filterPills.forEach((pill) => {
-    pill.addEventListener('click', () => {
-      const filter = pill.getAttribute('data-filter');
+  filterTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const filter = tab.getAttribute('data-filter');
 
-      filterPills.forEach((btn) => {
-        const active = btn === pill;
+      filterTabs.forEach((btn) => {
+        const active = btn === tab;
         btn.classList.toggle('active', active);
         btn.setAttribute('aria-selected', String(active));
       });

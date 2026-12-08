@@ -1308,10 +1308,17 @@ a {
   }
 
   .portrait-frame {
-    width: 72px;
-    height: 72px;
+    width: 120px;
+    height: 90px;
     border-radius: 8px;
     margin: 0 0 8pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .portrait-frame img {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .hero-ledger-card {

@@ -456,7 +456,7 @@ a {
   margin: 0 0 1.15rem;
   border-radius: 10px;
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 5 / 4;
   background-color: var(--bezel-bg);
   box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.08);
 }
@@ -465,8 +465,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 42% 18%;
-  transform: scaleX(-1);
+  object-position: center 15%;
   display: block;
 }
 
@@ -1347,8 +1346,8 @@ a {
   }
 
   .portrait-frame {
-    width: 120px;
-    height: 90px;
+    width: 88px;
+    height: 88px;
     border-radius: 8px;
     margin: 0 0 8pt;
     -webkit-print-color-adjust: exact;

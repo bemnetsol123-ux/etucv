@@ -1346,6 +1346,18 @@ a {
   }
 }
 
+/* Desktop Editorial Sheet Frame */
+@media (min-width: 1120px) {
+  .nav-inner,
+  main,
+  .site-footer {
+    max-width: 1080px;
+    margin: 0 auto;
+    border-left: 1px solid var(--border-strong);
+    border-right: 1px solid var(--border-strong);
+  }
+}
+
 /* Print */
 @media print {
   @page {
@@ -1377,6 +1389,12 @@ a {
   .container {
     max-width: none;
     padding: 0;
+  }
+
+  main,
+  .site-footer {
+    max-width: none;
+    border: none;
   }
 
   h2,

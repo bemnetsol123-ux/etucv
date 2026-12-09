@@ -27,6 +27,12 @@
         navToggle.focus();
       }
     });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 780 && mobileDrawer.classList.contains('open')) {
+        closeDrawer();
+      }
+    });
   }
 
   // Print / Save as PDF button

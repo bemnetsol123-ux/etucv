@@ -536,10 +536,7 @@ a {
 
 .about-portrait {
   margin: 20px 0 0;
-  background-color: var(--surface-1);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 12px 12px 0;
+  padding: 0;
   overflow: hidden;
 }
 

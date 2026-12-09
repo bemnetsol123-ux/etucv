@@ -534,8 +534,12 @@ a {
   margin-bottom: 0;
 }
 
+.about-heading {
+  margin-bottom: 24px !important;
+}
+
 .about-portrait {
-  margin: 20px 0 0;
+  margin: 4px 0 0;
   padding: 0;
   overflow: hidden;
 }
@@ -1101,6 +1105,7 @@ a {
 
   .about-portrait {
     max-width: 240px;
+    margin: 0 auto;
   }
 }
 

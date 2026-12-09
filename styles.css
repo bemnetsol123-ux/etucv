@@ -534,6 +534,23 @@ a {
   margin-bottom: 0;
 }
 
+.about-portrait {
+  margin: 20px 0 0;
+  background-color: var(--surface-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px 12px 0;
+  overflow: hidden;
+}
+
+.about-portrait img {
+  width: 100%;
+  height: auto;
+  display: block;
+  -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+}
+
 /* Experience & Filter Tabs */
 .section-heading-row {
   display: flex;
@@ -1084,6 +1101,10 @@ a {
     grid-template-columns: 1fr;
     gap: 16px;
   }
+
+  .about-portrait {
+    max-width: 240px;
+  }
 }
 
 @media (max-width: 780px) {
@@ -1325,7 +1346,8 @@ a {
   .toast,
   .site-footer,
   .status-dot,
-  .credentials-actions {
+  .credentials-actions,
+  .about-portrait {
     display: none !important;
   }
 

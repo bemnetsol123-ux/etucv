@@ -878,6 +878,7 @@ a {
 
 .org-link {
   display: inline-block;
+  align-self: flex-start;
   text-decoration: none;
   border-bottom: 1px solid var(--border-strong);
   transition: border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease);

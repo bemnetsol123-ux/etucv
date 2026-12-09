@@ -1081,12 +1081,32 @@ a {
   }
 
   .btn-nav-cta {
-    min-height: 44px;
-    padding: 8px 12px;
+    min-height: 48px;
+    padding: 8px 16px;
   }
 
   .nav-toggle {
     display: inline-flex;
+    width: 48px;
+    height: 48px;
+  }
+
+  .mobile-nav a:not(.btn),
+  .btn {
+    min-height: 48px;
+  }
+
+  .social-icon-link,
+  .footer-icon-link,
+  .back-to-top {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-icon-link {
+    min-width: 48px;
+    justify-content: center;
   }
 }
 
@@ -1101,6 +1121,13 @@ a {
 
   .hero {
     padding: 88px 0 40px;
+  }
+
+  .hero-content,
+  .hero-ledger-card,
+  .timeline-meta,
+  .timeline-detail {
+    min-width: 0;
   }
 
   .profile-header {
@@ -1136,46 +1163,61 @@ a {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+
+  .copy-btn {
+    min-height: 48px;
+    min-width: 48px;
+    padding: 8px 16px;
+  }
+
+  .site-footer {
+    padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+  }
 }
 
 @media (max-width: 520px) {
   .filter-bar {
     display: flex;
+    flex-wrap: wrap;
     width: 100%;
   }
 
   .filter-tab {
-    flex: 1 1 0;
-    font-size: 0.8rem;
-    padding: 8px 6px;
+    flex: 1 1 auto;
+    min-height: 48px;
+    font-size: 0.84rem;
+    padding: 8px 12px;
     text-align: center;
-    white-space: nowrap;
   }
 
   .credentials-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
   }
 
   .credentials-actions .btn {
-    width: 100%;
+    flex: 1 1 140px;
+    width: auto;
     justify-content: center;
     padding: 8px 12px;
+    text-align: center;
   }
 }
 
 @media (max-width: 480px) {
   .hero-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
   }
 
   .hero-actions .btn {
-    width: 100%;
+    flex: 1 1 140px;
+    width: auto;
     justify-content: center;
     padding: 8px 12px;
+    text-align: center;
   }
 
   .hero-actions .btn-ghost {
@@ -1191,9 +1233,10 @@ a {
 
   .hero-highlight-item {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    gap: 16px;
+    gap: 4px 16px;
     padding-bottom: 8px;
     border-bottom: 1px solid var(--border-subtle);
   }
@@ -1218,16 +1261,9 @@ a {
   .lang-list dd {
     text-align: left;
   }
-
-  .copy-btn {
-    min-height: 36px;
-    padding: 8px 12px;
-  }
 }
 
 @media (max-width: 360px) {
-  .hero-actions,
-  .credentials-actions,
   .ledger-metrics {
     grid-template-columns: 1fr;
   }

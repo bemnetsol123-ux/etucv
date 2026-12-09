@@ -163,6 +163,12 @@
     );
   }
 
+  // Deter casual right-click or drag saving on personal portraits
+  document.querySelectorAll('.portrait-frame, .about-portrait').forEach((container) => {
+    container.addEventListener('contextmenu', (e) => e.preventDefault());
+    container.addEventListener('dragstart', (e) => e.preventDefault());
+  });
+
   // Footer year
   const yearEl = document.getElementById('year');
   if (yearEl) {

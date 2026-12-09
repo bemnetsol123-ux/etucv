@@ -415,6 +415,9 @@ a {
   overflow: hidden;
   background-color: var(--surface-2);
   border: 1px solid var(--border-subtle);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .portrait-frame img {
@@ -423,6 +426,10 @@ a {
   object-fit: cover;
   object-position: center 15%;
   display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .profile-header-meta {
@@ -542,12 +549,19 @@ a {
   margin: 4px 0 0;
   padding: 0;
   overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .about-portrait img {
   width: 100%;
   height: auto;
   display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
   -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
   mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
 }

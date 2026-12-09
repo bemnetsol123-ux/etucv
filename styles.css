@@ -855,12 +855,13 @@ a {
 }
 
 .contact-link {
-  font-size: 0.98rem;
-  font-weight: 600;
+  font-size: 0.96rem;
+  font-weight: 400;
   color: var(--text-1);
   text-decoration: none;
   overflow-wrap: anywhere;
-  border-bottom: 1px solid var(--border-strong);
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid var(--border-subtle);
   transition: border-color var(--dur-1) var(--ease), color var(--dur-1) var(--ease);
 }
 
@@ -928,8 +929,8 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.98rem;
-  font-weight: 600;
+  font-size: 0.96rem;
+  font-weight: 400;
   color: var(--text-1);
   text-decoration: none;
   padding: 4px 0;

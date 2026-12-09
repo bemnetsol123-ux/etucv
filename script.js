@@ -49,14 +49,21 @@
         btn.setAttribute('aria-selected', String(active));
       });
 
+      const visibleEntries = [];
       timelineEntries.forEach((entry) => {
         const tier = entry.getAttribute('data-tier');
         const show = filter === 'all' || tier === filter;
         entry.classList.toggle('is-hidden', !show);
+        entry.classList.remove('is-first-visible', 'is-last-visible');
         if (show) {
-          entry.classList.add('is-visible');
+          visibleEntries.push(entry);
         }
       });
+
+      if (visibleEntries.length) {
+        visibleEntries[0].classList.add('is-first-visible');
+        visibleEntries[visibleEntries.length - 1].classList.add('is-last-visible');
+      }
     });
   });
 
@@ -103,26 +110,6 @@
       }
     });
   });
-
-  // Scroll reveal choreography
-  const revealEls = document.querySelectorAll('.reveal');
-  if (revealEls.length && 'IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
-    );
-
-    revealEls.forEach((el) => revealObserver.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('is-visible'));
-  }
 
   // Active nav link highlighting
   const sections = document.querySelectorAll('main section[id]');

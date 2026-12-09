@@ -31,8 +31,9 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="Ehitnesh%20Bekele%20-%20CV.pdf" download class="btn btn-nav-cta">
-          <span>Download CV</span>
+        <a href="Ehitnesh%20Bekele%20-%20CV.pdf" download class="btn btn-nav-cta" aria-label="Download CV (PDF)">
+          <span class="nav-cta-full">Download CV</span>
+          <span class="nav-cta-short" aria-hidden="true">CV</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
         </a>
 
@@ -62,7 +63,7 @@
     <section id="top" class="hero">
       <div class="container">
         <div class="hero-grid">
-          <div class="hero-content reveal">
+          <div class="hero-content">
             <div class="status-line">
               <span class="status-dot" aria-hidden="true"></span>
               <span>Senior Accountant — Addis Ababa, Ethiopia</span>
@@ -85,15 +86,33 @@
                 <span>Print resume</span>
               </button>
             </div>
+
+            <dl class="hero-highlights" aria-label="Key career highlights">
+              <div class="hero-highlight-item">
+                <dt>Tenure</dt>
+                <dd>11+ Years</dd>
+              </div>
+              <div class="hero-highlight-item">
+                <dt>Audit &amp; Statements</dt>
+                <dd>7+ Years Senior</dd>
+              </div>
+              <div class="hero-highlight-item">
+                <dt>Primary Ledger</dt>
+                <dd>Peachtree</dd>
+              </div>
+            </dl>
           </div>
 
-          <aside class="hero-ledger-card reveal" aria-label="Executive profile summary">
-            <figure class="portrait-frame">
-              <img src="ehitnesh-portrait.webp" alt="Portrait of Ehitnesh Bekele, Senior Accountant" width="400" height="320" loading="eager" decoding="async">
-            </figure>
-            <div class="ledger-card-head">
-              <span class="ledger-card-title">Executive Profile</span>
-              <span class="ledger-card-year">2013 – Present</span>
+          <aside class="hero-ledger-card" aria-label="Executive profile summary">
+            <div class="profile-header">
+              <figure class="portrait-frame">
+                <img src="ehitnesh-portrait.webp" alt="Portrait of Ehitnesh Bekele, Senior Accountant" width="192" height="192" loading="eager" decoding="async">
+              </figure>
+              <div class="profile-header-meta">
+                <span class="ledger-card-title">Executive Profile</span>
+                <span class="ledger-card-year">2013 – Present</span>
+                <span class="ledger-card-loc">Addis Ababa, Ethiopia</span>
+              </div>
             </div>
             <dl class="ledger-metrics">
               <div class="ledger-metric">
@@ -127,7 +146,7 @@
     </section>
 
     <section id="about" class="section">
-      <div class="container split-section reveal">
+      <div class="container split-section">
         <div class="section-heading">
           <h2>About</h2>
         </div>
@@ -147,18 +166,18 @@
 
     <section id="experience" class="section">
       <div class="container">
-        <div class="section-heading-row reveal">
+        <div class="section-heading-row">
           <h2>Experience</h2>
 
           <div class="filter-bar" role="tablist" aria-label="Filter career timeline">
             <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All roles (6)</button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="senior">Senior roles (2)</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="senior">Senior (2)</button>
             <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="earlier">Foundation (4)</button>
           </div>
         </div>
 
         <ol class="timeline">
-          <li class="timeline-entry reveal" data-tier="senior">
+          <li class="timeline-entry is-first-visible" data-tier="senior">
             <div class="timeline-meta">
               <div class="timeline-date-row">
                 <span class="timeline-date">May 2026 – Present</span>
@@ -178,7 +197,7 @@
             </div>
           </li>
 
-          <li class="timeline-entry reveal" data-tier="senior">
+          <li class="timeline-entry" data-tier="senior">
             <div class="timeline-meta">
               <span class="timeline-date">Nov 2018 – Apr 2026</span>
               <span class="timeline-duration">7 years, 5 months</span>
@@ -194,7 +213,7 @@
             </div>
           </li>
 
-          <li class="timeline-entry reveal" data-tier="earlier">
+          <li class="timeline-entry" data-tier="earlier">
             <div class="timeline-meta">
               <span class="timeline-date">2 years</span>
               <span class="timeline-org">Hibret Butchery Trades S.C</span>
@@ -208,7 +227,7 @@
             </div>
           </li>
 
-          <li class="timeline-entry reveal" data-tier="earlier">
+          <li class="timeline-entry" data-tier="earlier">
             <div class="timeline-meta">
               <span class="timeline-date">2 years</span>
               <span class="timeline-org">K.O.JJ Food Processing P.L.C</span>
@@ -222,7 +241,7 @@
             </div>
           </li>
 
-          <li class="timeline-entry reveal" data-tier="earlier">
+          <li class="timeline-entry" data-tier="earlier">
             <div class="timeline-meta">
               <span class="timeline-date">3 months</span>
               <span class="timeline-org">Issachor Agro Input Importer &amp; DST P.L.C</span>
@@ -236,7 +255,7 @@
             </div>
           </li>
 
-          <li class="timeline-entry reveal" data-tier="earlier">
+          <li class="timeline-entry is-last-visible" data-tier="earlier">
             <div class="timeline-meta">
               <span class="timeline-date">3 months</span>
               <span class="timeline-org">Office Internship</span>
@@ -255,7 +274,7 @@
     <section id="capabilities" class="section">
       <div class="container">
         <div class="capabilities-grid">
-          <div class="cap-block reveal">
+          <div class="cap-block">
             <h2>Skills &amp; Systems</h2>
             <div class="skill-groups">
               <div class="skill-group">
@@ -283,9 +302,9 @@
             </div>
           </div>
 
-          <div class="cap-block reveal">
+          <div class="cap-block">
             <h2>Education &amp; Languages</h2>
-            <div class="credential-card">
+            <div class="credential-ledger">
               <p class="credential-date">July 11, 2013 G.C</p>
               <h3>BSc Degree in Accounting and Finance</h3>
               <p class="credential-place">Arba Minch University</p>
@@ -304,13 +323,21 @@
                 </div>
               </dl>
             </div>
+
+            <div class="training-box">
+              <h3>Regulatory &amp; Tax Training</h3>
+              <ul class="ledger-list">
+                <li><span>Ministry of Revenue Ethiopia</span><span>Tax declarations</span></li>
+                <li><span>Statutory Compliance</span><span>VAT &amp; withholding</span></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <section id="references" class="section">
-      <div class="container split-section reveal">
+      <div class="container split-section">
         <div class="section-heading">
           <h2>References</h2>
         </div>
@@ -339,7 +366,7 @@
     </section>
 
     <section id="contact" class="section contact-section">
-      <div class="container split-section reveal">
+      <div class="container split-section">
         <div class="section-heading">
           <h2>Contact</h2>
         </div>
@@ -406,6 +433,11 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </a>
             </div>
+          </div>
+
+          <div class="print-qr-row" aria-hidden="true">
+            <img src="qr-code.png" alt="" width="64" height="64">
+            <p>Scan to view online CV &amp; LinkedIn profile</p>
           </div>
         </div>
       </div>

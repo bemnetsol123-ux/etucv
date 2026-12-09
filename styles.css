@@ -1254,12 +1254,13 @@ a {
 @media print {
   @page {
     size: A4;
-    margin: 12mm 14mm;
+    margin: 10mm 12mm;
   }
 
   .scroll-progress,
   .site-header,
   .hero-actions,
+  .hero-highlights,
   .filter-bar,
   .copy-btn,
   .toast,
@@ -1272,8 +1273,8 @@ a {
   body {
     background: var(--bg);
     color: var(--text-1);
-    font-size: 9.5pt;
-    line-height: 1.42;
+    font-size: 9pt;
+    line-height: 1.38;
   }
 
   .container {
@@ -1281,29 +1282,35 @@ a {
     padding: 0;
   }
 
-  .reveal {
-    opacity: 1 !important;
-    transform: none !important;
+  h2,
+  h3 {
+    break-after: avoid;
   }
 
   .hero {
-    padding: 0 0 12px;
+    padding: 0 0 8px;
     border-bottom: 1px solid var(--brand);
   }
 
   .hero-grid {
-    grid-template-columns: 1fr 220px;
-    gap: 20px;
+    grid-template-columns: 1fr 228px;
+    gap: 16px;
     align-items: start;
   }
 
+  .status-line {
+    margin-bottom: 4px;
+    font-size: 8.5pt;
+  }
+
   .hero h1 {
-    font-size: 22pt;
-    margin-bottom: 8px;
+    font-size: 20pt;
+    margin-bottom: 4px;
   }
 
   .hero-summary {
-    font-size: 9.5pt;
+    font-size: 9pt;
+    line-height: 1.4;
     margin-bottom: 0;
   }
 
@@ -1316,10 +1323,16 @@ a {
     padding: 0 0 0 12px;
   }
 
+  .profile-header {
+    gap: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+  }
+
   .portrait-frame {
-    width: 88px;
-    height: 88px;
-    margin: 0 0 8px;
+    width: 64px;
+    height: 64px;
+    margin: 0;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -1329,39 +1342,129 @@ a {
     print-color-adjust: exact;
   }
 
+  .ledger-card-title {
+    font-size: 8.5pt;
+  }
+
+  .ledger-card-year,
+  .ledger-card-loc {
+    font-size: 7.8pt;
+  }
+
   .ledger-metrics {
-    grid-template-columns: 1fr;
-    gap: 4px;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 8px;
+  }
+
+  .ledger-metric {
+    padding: 0;
+    border-bottom: none;
+  }
+
+  .ledger-metric dt {
+    font-size: 7.2pt;
+    margin-bottom: 2px;
+  }
+
+  .ledger-metric dd {
+    font-size: 8pt;
+    line-height: 1.25;
   }
 
   .section {
-    padding: 12px 0;
+    padding: 8px 0;
   }
 
   .section h2 {
-    font-size: 12pt;
+    font-size: 11.5pt;
     color: var(--brand);
   }
 
   .split-section {
-    grid-template-columns: 108px 1fr;
-    gap: 16px;
+    grid-template-columns: 96px 1fr;
+    gap: 12px;
+  }
+
+  .lead-text {
+    font-size: 9.2pt;
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+
+  .section-body p {
+    margin-bottom: 4px;
+  }
+
+  .section-heading-row {
+    margin-bottom: 8px;
+    padding-bottom: 4px;
   }
 
   .timeline-entry {
-    grid-template-columns: 168px 1fr;
+    grid-template-columns: 160px 1fr;
     gap: 12px;
-    padding: 8px 0;
+    padding: 4px 0;
     break-inside: avoid;
+  }
+
+  .timeline-entry.is-first-visible {
+    padding-top: 2px;
   }
 
   .timeline-entry.is-hidden {
     display: grid !important;
   }
 
+  .timeline-date,
+  .timeline-org {
+    font-size: 8.5pt;
+  }
+
+  .timeline-duration,
+  .timeline-dept,
+  .status-inline {
+    font-size: 7.8pt;
+  }
+
+  .timeline-detail h3 {
+    font-size: 9.5pt;
+    margin-bottom: 2px;
+  }
+
+  .timeline-detail li {
+    margin-bottom: 2px;
+  }
+
   .capabilities-grid {
-    grid-template-columns: 1.25fr 0.75fr;
+    grid-template-columns: 1.35fr 0.65fr;
     gap: 16px;
+  }
+
+  .cap-block h2 {
+    margin-bottom: 8px;
+  }
+
+  .skill-groups {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .skill-group h3,
+  .languages-box h3,
+  .training-box h3 {
+    font-size: 8.5pt;
+    margin-bottom: 4px;
+  }
+
+  .ledger-list li {
+    padding: 2px 0;
+    font-size: 8.2pt;
+    gap: 8px;
+  }
+
+  .ledger-list li span:last-child {
+    font-size: 7.6pt;
   }
 
   .credential-ledger,
@@ -1374,25 +1477,107 @@ a {
     padding: 0;
   }
 
-  .print-qr-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 12px;
-    padding-top: 8px;
-    border-top: 1px solid var(--border-subtle);
+  .credential-ledger {
+    padding: 4px 0;
+    border-top: 1px solid var(--border-strong);
+    border-bottom: 1px solid var(--border-subtle);
   }
 
-  .print-qr-row p {
-    margin: 0;
-    font-size: 8.5pt;
-    color: var(--text-3);
+  .credential-date {
+    font-size: 8pt;
+  }
+
+  .credential-ledger h3 {
+    font-size: 9.2pt;
+  }
+
+  .credential-place {
+    font-size: 8.2pt;
+  }
+
+  .languages-box,
+  .training-box {
+    margin-top: 8px;
+  }
+
+  .lang-list > div {
+    padding: 4px 0;
+    font-size: 8.2pt;
+  }
+
+  .lang-list dd {
+    font-size: 8pt;
   }
 
   .references-grid,
   .contact-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    gap: 8px 16px;
+    padding-top: 4px;
+    border-top: none;
+  }
+
+  .reference-card,
+  .contact-item {
+    padding-bottom: 4px;
+    border-bottom: none;
+    break-inside: avoid;
+  }
+
+  .reference-card h3 {
+    font-size: 9.2pt;
+  }
+
+  .reference-role,
+  .contact-label {
+    font-size: 8pt;
+    margin-bottom: 2px;
+  }
+
+  .contact-link,
+  .contact-static,
+  .social-icon-link {
+    font-size: 8.5pt;
+  }
+
+  .contact-panel {
+    margin-top: 4px;
+  }
+
+  .credentials-panel {
+    margin-top: 8px;
+    gap: 4px;
+    break-inside: avoid;
+  }
+
+  .credentials-copy h3 {
+    font-size: 9pt;
+    margin-bottom: 2px;
+  }
+
+  .credentials-copy p {
+    font-size: 8.2pt;
+  }
+
+  .print-qr-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 4px;
+    border-top: 1px solid var(--border-subtle);
+    break-inside: avoid;
+  }
+
+  .print-qr-row img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .print-qr-row p {
+    margin: 0;
+    font-size: 8pt;
+    color: var(--text-3);
   }
 
   a {

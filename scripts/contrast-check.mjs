@@ -18,9 +18,11 @@ const ramps = [...blocks.keys()].map((k) => k.match(/^\[data-ramp="([\w-]+)"\]$/
 
 const themes = [
   ["neutral light", { ...get(":root") }, false],
+  ["neutral dark", { ...get(":root"), ...get('[data-theme="dark"]') }, true],
 ];
 for (const r of ramps) {
   themes.push([`${r} light`, { ...get(":root"), ...get(`[data-ramp="${r}"]`) }, false]);
+  themes.push([`${r} dark`, { ...get(":root"), ...get('[data-theme="dark"]'), ...get(`[data-ramp="${r}"]`), ...get(`[data-ramp="${r}"][data-theme="dark"]`) }, true]);
 }
 
 const hex = (v) => { const m = /^#([0-9a-f]{6})$/i.exec((v || "").trim()); return m ? [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16)) : null; };

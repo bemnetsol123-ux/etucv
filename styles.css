@@ -148,6 +148,31 @@ a {
   gap: 8px;
 }
 
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-1);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-1);
+  cursor: pointer;
+  padding: 0;
+  transition: background-color var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease);
+}
+
+.theme-toggle:hover {
+  background: var(--surface-2);
+  border-color: var(--border-strong);
+}
+
+:root:not([data-theme="dark"]) .theme-toggle .icon-sun,
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
 .nav-toggle {
   display: none;
   position: relative;
@@ -1147,6 +1172,11 @@ a {
     height: 48px;
   }
 
+  .theme-toggle {
+    width: 48px;
+    height: 48px;
+  }
+
   .mobile-nav a:not(.btn),
   .btn {
     min-height: 48px;
@@ -1319,6 +1349,38 @@ a {
   .ledger-list li span:last-child,
   .lang-list dd {
     text-align: right;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-inner {
+    gap: 8px;
+    padding: 8px 12px;
+  }
+
+  .brand {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand-name {
+    font-size: 0.85rem;
+  }
+
+  .nav-actions {
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .btn-nav-cta {
+    min-height: 44px;
+    padding: 8px 12px;
+  }
+
+  .nav-toggle,
+  .theme-toggle {
+    width: 44px;
+    height: 44px;
   }
 }
 

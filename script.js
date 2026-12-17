@@ -163,30 +163,6 @@
     );
   }
 
-  // Theme toggle (light / dark)
-  const themeToggle = document.getElementById('theme-toggle');
-  const syncThemeButton = (isDark) => {
-    if (!themeToggle) return;
-    themeToggle.setAttribute('aria-pressed', String(isDark));
-    themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-  };
-
-  if (themeToggle) {
-    syncThemeButton(document.documentElement.getAttribute('data-theme') === 'dark');
-
-    themeToggle.addEventListener('click', () => {
-      const nextDark = document.documentElement.getAttribute('data-theme') !== 'dark';
-      if (nextDark) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        try { localStorage.setItem('theme', 'dark'); } catch {}
-      } else {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('theme', 'light'); } catch {}
-      }
-      syncThemeButton(nextDark);
-    });
-  }
-
   // Deter casual right-click or drag saving on personal portraits
   document.querySelectorAll('.portrait-frame, .about-portrait').forEach((container) => {
     container.addEventListener('contextmenu', (e) => e.preventDefault());
